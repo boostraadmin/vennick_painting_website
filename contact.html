@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact &amp; Free Quote | Vennik Painting</title>
+<meta name="description" content="Get a free, fixed quote from Vennik Painting. Auckland based, servicing residential and commercial clients.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-row">
+    <a href="index.html" class="brand"><img src="assets/logo.png" alt="Vennik Painting"></a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <span class="phone">021 194 4278</span>
+      <a href="contact.html" class="btn btn-primary">Get a Free Quote</a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <p class="breadcrumb"><a href="index.html">Home</a> / Contact</p>
+    <h1>Get a Free, Fixed Quote</h1>
+    <p>Tell us about your project and we'll be in touch — no obligation, no surprises.</p>
+  </div>
+</section>
+
+<div class="stroke-divider">
+  <svg viewBox="0 0 1200 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0,20 C150,55 300,0 450,25 C600,50 750,5 900,22 C1050,40 1150,10 1200,18 L1200,60 L0,60 Z" fill="#FAF7F1"></path>
+  </svg>
+</div>
+
+<section class="section-tight">
+  <div class="container split" style="align-items:flex-start;">
+
+    <div class="form-card">
+      <h2 style="margin-bottom:6px;">Request your quote</h2>
+      <p style="color:var(--ink-soft);margin-bottom:26px;">Fill in the details below and we'll get back to you within one business day.</p>
+      <form id="quote-form">
+        <div class="form-row">
+          <div class="field">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="service">Service needed</label>
+            <select id="service" name="service">
+              <option>Residential Interior</option>
+              <option>Residential Exterior</option>
+              <option>Commercial</option>
+              <option>Roofing</option>
+              <option>Graffiti Coverage</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="suburb">Suburb</label>
+            <input type="text" id="suburb" name="suburb" placeholder="e.g. Mount Eden">
+          </div>
+        </div>
+        <div class="field">
+          <label for="details">Project details</label>
+          <textarea id="details" name="details" placeholder="Tell us about the space, size, and rough timeframe"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Send Request</button>
+        <p class="form-note">This form is a front-end demo — connect it to email or a form service (e.g. Formspree, Netlify Forms) before going live.</p>
+        <div class="form-success">Thanks — your request has been noted. Isaac's team will be in touch within one business day.</div>
+      </form>
+    </div>
+
+    <div>
+      <p class="eyebrow">Get in touch</p>
+      <h2>Auckland based, ready to help</h2>
+      <p style="color:var(--ink-soft);">Prefer to call or email directly? Reach out any time.</p>
+
+      <ul class="check-list" style="margin-top:20px;">
+        <li>Phone: <a href="tel:0211944278" style="font-weight:600;">021 194 4278</a></li>
+        <li>Email: <a href="mailto:enquiries@vennikpainting.com" style="font-weight:600;">enquiries@vennikpainting.com</a></li>
+        <li>Location: Auckland, New Zealand</li>
+        <li>Instagram: <a href="https://www.instagram.com/vennikpainting/" style="font-weight:600;">@vennikpainting</a></li>
+      </ul>
+
+      <div class="card" style="margin-top:30px;background:var(--navy);border-color:var(--navy);">
+        <h3 style="color:#fff;">Every job is backed by</h3>
+        <ul class="check-list">
+          <li style="color:rgba(255,255,255,.75);border-bottom-color:rgba(255,255,255,.12);">AS/NZS 2311:2017 standard workmanship</li>
+          <li style="color:rgba(255,255,255,.75);border-bottom-color:rgba(255,255,255,.12);">A 5-year warranty</li>
+          <li style="color:rgba(255,255,255,.75);">Free, no-obligation fixed quotes</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="Vennik Painting">
+        <p>Transforming homes and businesses across Auckland with precision and care. AS/NZS 2311:2017 standard, 5-year warranty.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="about.html">About Isaac</a></li>
+          <li><a href="contact.html">Get a Quote</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html">Interior Painting</a></li>
+          <li><a href="services.html">Exterior Painting</a></li>
+          <li><a href="services.html">Commercial</a></li>
+          <li><a href="services.html">Roofs</a></li>
+          <li><a href="services.html">Graffiti Coverage</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Auckland, New Zealand</li>
+          <li><a href="mailto:enquiries@vennikpainting.com">enquiries@vennikpainting.com</a></li>
+          <li><a href="tel:0211944278">021 194 4278</a></li>
+          <li><a href="https://www.instagram.com/vennikpainting/">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Vennik Painting. All rights reserved.</span>
+      <span>BCITO Certified · EWP Certified</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
